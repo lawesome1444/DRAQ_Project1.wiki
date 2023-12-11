@@ -2,6 +2,9 @@ Welcome to the User Guide for the GotNoGames React application. GotNoGames is an
 
 With that said, please find the user guides for each specific page below:
 
-to/do
+* [Home Page](https://github.com/lawesome1444/DRAQ_Project1/wiki/User-Guide-%232:-Home-Page)
+* [Store](https://github.com/lawesome1444/DRAQ_Project1/wiki/User-Guide-%232:-Store)
+* [Edit](https://github.com/lawesome1444/DRAQ_Project1/wiki/User-Guide-%233:-Edit)
+* [Add Game](https://github.com/lawesome1444/DRAQ_Project1/wiki/User-Guide-%234:-Add-Game)
 
 Thank you for using this application!
