@@ -1,0 +1,4 @@
+When a game's Edit button has been pressed on the Store page, the user will be directed to this page so that they may edit the game's information. Each of the value fields are auto-filled with the current information associated with the game that is being edited. The Description text entry field supports resizing (drag from the right corner) and scrolling, making it easier to type and handle the large amounts of text that descriptions can potentially have. Prices between "0" and "150" are supported and cents may be entered. When the user is satisfied with the changes, they can press the "Submit Edits" button to apply the changes and the user will then be redirected back to the [Store Page](https://github.com/lawesome1444/DRAQ_Project1/wiki/User-Guide-%232:-Store).
+
+# Edit
+![editgame](https://github.com/lawesome1444/DRAQ_Project1/assets/29216270/0dbbb568-befd-49bf-91d8-f07efe3c8122)
